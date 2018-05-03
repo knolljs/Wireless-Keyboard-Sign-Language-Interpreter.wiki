@@ -8,4 +8,4 @@
 
 [Contributions](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Contributions)
 
-[Refrences](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Contributions)
+[Refrences](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Refrences)
