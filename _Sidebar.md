@@ -4,7 +4,7 @@
 
 [How to Use](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/How-to-Use)
 
-[Conclusion](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/How-to-Use)
+[Conclusion](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Conclusion)
 
 [Contributions](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Contributions)
 
