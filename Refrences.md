@@ -1,4 +1,7 @@
 Works Cited
+
 https://howtomechatronics.com/tutorials/arduino/how-to-configure-pair-two-hc-05-bluetooth-module-master-slave-commands/
 -This cite gives a basic understanding of how AT commands are used to change various internal setting on the HC-05 chips. It also provides examples of the Arduino code necessary to allow the chips to communicate.
 
+http://www.tronixforum.com/post/problem-in-communicating-hc-05-7332582
+-This gave us a better understanding how software serial works. It also showed us the syntax for SoftwareSerial.h to create a secondary serial communication port set with I/O pins other than the standard 0 and 1.
