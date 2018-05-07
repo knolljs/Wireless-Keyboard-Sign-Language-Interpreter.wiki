@@ -5,3 +5,8 @@ https://howtomechatronics.com/tutorials/arduino/how-to-configure-pair-two-hc-05-
 
 http://www.tronixforum.com/post/problem-in-communicating-hc-05-7332582
 -This gave us a better understanding how software serial works. It also showed us the syntax for SoftwareSerial.h to create a secondary serial communication port set with I/O pins other than the standard 0 and 1.
+
+https://www.robotshop.com/media/files/PDF/datasheet-1182.pdf
+-The datasheet for the A4988 stepper motor driver. We gained a better understanding of how to wire the chip using this pdf.
+
+
