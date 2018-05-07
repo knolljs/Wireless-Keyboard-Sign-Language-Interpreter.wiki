@@ -9,4 +9,5 @@ http://www.tronixforum.com/post/problem-in-communicating-hc-05-7332582
 https://www.robotshop.com/media/files/PDF/datasheet-1182.pdf
 -The datasheet for the A4988 stepper motor driver. We gained a better understanding of how to wire the chip using this pdf.
 
-
+www.jjrobots.com/iboardbot-assembly-instructions/
+-This site helped us assemble the I-Board-Bot.
