@@ -6,5 +6,5 @@ To get into AT command mode, wire the HC-05 to the Arduino according to the diag
 
 Kevin's Stuff
 
-If you don't want to edit anything about the hardware or software for the I-Board-Bot side of things, it is fairly easy to use. Simply set up the hardware according to the diagram below, make sure the HC-05 chips have been set up as described above, download the software onto the Arduino and await input from the flex-sensor gloves.
+If you don't want to edit anything about the hardware or software for the I-Board-Bot side of things, it is fairly easy to use. Simply set up the hardware according to the diagram below, make sure the HC-05 chips have been set up as described above, download the software onto the Arduino and await input from the flex-sensor gloves. The assembly instructions for jjRobot's I-Board-Bot have been linked in the references section. Follow them to set up the I-Board-Bot, but connect the stepper motors and servos to the Arduino Uno and its accompanying breadboard according to the diagram below instead of to the Arduino Leonardo and Brain shield as described in the assembly guide.
 
