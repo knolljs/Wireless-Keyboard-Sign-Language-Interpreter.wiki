@@ -4,3 +4,4 @@
 * [Conclusion](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Conclusion)
 * [Contributions](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Contributions)
 * [Refrences](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/Refrences)
+* [How to Build](https://github.com/knolljs/Wireless-Keyboard-Sign-Language-Interpreter/wiki/How-to-build)
