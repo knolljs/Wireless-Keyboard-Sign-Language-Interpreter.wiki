@@ -9,3 +9,5 @@ We set out to create a glove that could be used in place of a keyboard that woul
 ## Bill of Materials
 
 ![Bill of Materials](https://i.imgur.com/k1BACPS.png)
+
+Some of the parts that come with the I-Board-Bot are unnecessary for the purpose of this project(the Arduino Leonardo and Brain Shield for example). You may be able to purchase the kit without the Leonardo or Brain Shield to reduce the total cost. 
