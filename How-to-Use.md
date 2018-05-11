@@ -1,4 +1,4 @@
-Kevin's explanation of how to use the flex sensor gloves. 
+The flex sensor gloves detect the alphabet in binary. Where A is 1 B is 2 or 01 and so on. To send a single simple bend the fingers you wish to send. You will notice that before you bend your fingers there will be a lit LED on the ardduino. After an input is detected the light will turn off. The light will turn back on after all sensors are set back to the straight position. If you are having trouble getting the correct letters to display uncomment the section of code labled "troubleshoot angles". This will repeat an output of the current angles of the flex sensors. Check to see if some of the sensors are at or close to 0 when they are straight and close to 90 when bent. If they are off adjust the resistance values for straight and bent of that sensor.
 
 If you don't want to edit anything about the hardware or software for the I-Board-Bot side of things, it is fairly easy to use. Simply set up the hardware and software according to the instructions in the "How to Build" tab and wait for input from the flex sensor gloves.
 
