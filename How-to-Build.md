@@ -8,6 +8,8 @@ To get into AT command mode, wire the HC-05 to the Arduino according to the diag
 ## How to Build the Flex Sensor Gloves and Accompanying Circuitry
 ![Flex Sensor Gloves and Circuitry](https://i.imgur.com/qfvo1IO.png)
 
+Duplicate the ciruit above for the flex sensor gloves. This uses 5 10kΩ resitors, one for each flex sensor. The HC-O5 chip uses one 1kΩ andd one 2kΩ resistor. Pins used are the corresponding pins in the code. Each flexsensor has a different straight and 90° resistance, in order to insure accurate results, record the resistance between the two pins when the sensor is straight and bent at 90°, this will go in as the straight andd bent resistance, respectively, in the code. 
+
 ## How to Build the I-Board-Bot and Accompanying Circuitry
 
 The assembly guide for jjRobots' I-Board-Bot has been linked in references. The guide explains how to put together the whiteboard, 3D printed parts, stepper motors, and servos properly. Do not plug the servos and stepper motors into the Arduino Leonardo with the Brain Shield. For this project, plug them in as described below. 
