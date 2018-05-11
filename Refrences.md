@@ -11,3 +11,6 @@ https://www.robotshop.com/media/files/PDF/datasheet-1182.pdf
 
 www.jjrobots.com/iboardbot-assembly-instructions/
 -This site helped us assemble the I-Board-Bot.
+
+https://learn.sparkfun.com/tutorials/flex-sensor-hookup-guide
+-This site helped with first time setup of the flexsenors individual as well as the calulation for going from resistance to degrees.
