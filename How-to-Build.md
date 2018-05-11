@@ -8,7 +8,7 @@ To get into AT command mode, wire the HC-05 to the Arduino according to the diag
 ## How to Build the Flex Sensor Gloves and Accompanying Circuitry
 ![Flex Sensor Gloves and Circuitry](https://i.imgur.com/qfvo1IO.png)
 
-Duplicate the ciruit above for the flex sensor gloves. This uses 5 10kΩ resitors, one for each flex sensor. The HC-O5 chip uses one 1kΩ andd one 2kΩ resistor. Pins used are the corresponding pins in the code. Each flexsensor has a different straight and 90° resistance, in order to insure accurate results, record the resistance between the two pins when the sensor is straight and bent at 90°, this will go in as the straight andd bent resistance, respectively, in the code. 
+Duplicate the ciruit above for the flex sensor gloves. This uses 5 10kΩ resitors, one for each flex sensor. The HC-O5 chip uses one 1kΩ andd one 2kΩ resistor. Pins used are the corresponding pins in the code. Each flexsensor has a different straight and 90° resistance, in order to insure accurate results, record the resistance between the two pins when the sensor is straight and bent at 90°, this will go in as the straight andd bent resistance, respectively, in the code. The flex sensor pins are relativly small and may need to be soldered in order to insure the connection. Since the flex sensors only work bent in one direction, a good metho of attaching to the glove is the ink facing out on the knuckle sidde of the fingers. This will also make it easier to bend your fingers to get consistant results. Once the HC-O5 chip is also hooked up rember to unplug the TX and RX pins before uploading your code.
 
 ## How to Build the I-Board-Bot and Accompanying Circuitry
 
